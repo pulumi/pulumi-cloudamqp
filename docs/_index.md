@@ -12,7 +12,7 @@ The CloudAMQP provider is available as a package in all Pulumi languages:
 * JavaScript/TypeScript: [`@pulumi/cloudamqp`](https://www.npmjs.com/package/@pulumi/cloudamqp)
 * Python: [`pulumi-cloudamqp`](https://pypi.org/project/pulumi-cloudamqp/)
 * Go: [`github.com/pulumi/pulumi-cloudamqp/sdk/v3/go/cloudamqp`](https://github.com/pulumi/pulumi-cloudamqp)
-* .NET: [`Pulumi.Cloudamqp`](https://www.nuget.org/packages/Pulumi.Cloudamqp)
+* .NET: [`Pulumi.CloudAmqp`](https://www.nuget.org/packages/Pulumi.CloudAmqp)
 * Java: [`com.pulumi/cloudamqp`](https://central.sonatype.com/artifact/com.pulumi/cloudamqp)
 
 ## Overview
@@ -26,20 +26,13 @@ configured with the proper API key before it can be used.
 Use the navigation to the left to read about the available resources.
 ## Example Usage
 
-{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
-{{% choosable language typescript %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: nodejs
-config:
-    cloudamqp:apikey:
-        value: 'TODO: var.cloudamqp_customer_api_key'
-    cloudamqp:enableFasterInstanceDestroy:
-        value: true
-
+```bash
+pulumi config set cloudamqp:apikey <cloudamqp_customer_api_key>
+pulumi config set cloudamqp:enableFasterInstanceDestroy true
 ```
 
+{{< chooser language "typescript,python,go,csharp,java,yaml,hcl" >}}
+{{% choosable language typescript %}}
 ```typescript
 import * as pulumi from "@pulumi/pulumi";
 import * as cloudamqp from "@pulumi/cloudamqp";
@@ -88,18 +81,6 @@ const cloudwatch = new cloudamqp.IntegrationMetric("cloudwatch", {
 
 {{% /choosable %}}
 {{% choosable language python %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: python
-config:
-    cloudamqp:apikey:
-        value: 'TODO: var.cloudamqp_customer_api_key'
-    cloudamqp:enableFasterInstanceDestroy:
-        value: true
-
-```
-
 ```python
 import pulumi
 import pulumi_cloudamqp as cloudamqp
@@ -143,18 +124,6 @@ cloudwatch = cloudamqp.IntegrationMetric("cloudwatch",
 
 {{% /choosable %}}
 {{% choosable language csharp %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: dotnet
-config:
-    cloudamqp:apikey:
-        value: 'TODO: var.cloudamqp_customer_api_key'
-    cloudamqp:enableFasterInstanceDestroy:
-        value: true
-
-```
-
 ```csharp
 using System.Collections.Generic;
 using System.Linq;
@@ -235,18 +204,6 @@ return await Deployment.RunAsync(() =>
 
 {{% /choosable %}}
 {{% choosable language go %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: go
-config:
-    cloudamqp:apikey:
-        value: 'TODO: var.cloudamqp_customer_api_key'
-    cloudamqp:enableFasterInstanceDestroy:
-        value: true
-
-```
-
 ```go
 package main
 
@@ -332,18 +289,6 @@ func main() {
 {{% /choosable %}}
 {{% choosable language yaml %}}
 ```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: yaml
-config:
-    cloudamqp:apikey:
-        value: 'TODO: var.cloudamqp_customer_api_key'
-    cloudamqp:enableFasterInstanceDestroy:
-        value: true
-
-```
-
-```yaml
 resources:
   # Create a new cloudamqp instance
   instance:
@@ -399,18 +344,6 @@ resources:
 
 {{% /choosable %}}
 {{% choosable language java %}}
-```yaml
-# Pulumi.yaml provider configuration file
-name: configuration-example
-runtime: java
-config:
-    cloudamqp:apikey:
-        value: 'TODO: var.cloudamqp_customer_api_key'
-    cloudamqp:enableFasterInstanceDestroy:
-        value: true
-
-```
-
 ```java
 package generated_program;
 
