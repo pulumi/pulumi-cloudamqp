@@ -354,6 +354,7 @@ namespace Pulumi.CloudAmqp
         /// The node name, e.g. `green-guinea-pig-01`. Use `NodeNames` instead. This attribute will be removed in a future version.
         /// </summary>
         [Output("nodeName")]
+        [Obsolete(@"Use NodeNames instead. This attribute will be removed in a future version.")]
         public Output<string?> NodeName { get; private set; } = null!;
 
         /// <summary>
@@ -438,6 +439,7 @@ namespace Pulumi.CloudAmqp
         /// The node name, e.g. `green-guinea-pig-01`. Use `NodeNames` instead. This attribute will be removed in a future version.
         /// </summary>
         [Input("nodeName")]
+        [Obsolete(@"Use NodeNames instead. This attribute will be removed in a future version.")]
         public Input<string>? NodeName { get; set; }
 
         [Input("nodeNames")]
@@ -490,6 +492,7 @@ namespace Pulumi.CloudAmqp
         /// The node name, e.g. `green-guinea-pig-01`. Use `NodeNames` instead. This attribute will be removed in a future version.
         /// </summary>
         [Input("nodeName")]
+        [Obsolete(@"Use NodeNames instead. This attribute will be removed in a future version.")]
         public Input<string>? NodeName { get; set; }
 
         [Input("nodeNames")]

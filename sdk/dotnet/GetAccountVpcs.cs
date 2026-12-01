@@ -35,8 +35,9 @@ namespace Pulumi.CloudAmqp
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["vpcId"] = .Where(vpc =&gt; vpc.Name == myVpcName).Select(vpc =&gt; 
-        ///         {
+        ///         ["vpcId"] = .Where(vpc =&gt; {
+        ///             return vpc["name"] == myVpcName;
+        ///         }).Select(vpc =&gt; {
         ///             return vpc;
         ///         }).ToList()[0].Id,
         ///     };
@@ -74,8 +75,9 @@ namespace Pulumi.CloudAmqp
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["vpcId"] = .Where(vpc =&gt; vpc.Name == myVpcName).Select(vpc =&gt; 
-        ///         {
+        ///         ["vpcId"] = .Where(vpc =&gt; {
+        ///             return vpc["name"] == myVpcName;
+        ///         }).Select(vpc =&gt; {
         ///             return vpc;
         ///         }).ToList()[0].Id,
         ///     };
@@ -113,8 +115,9 @@ namespace Pulumi.CloudAmqp
         /// 
         ///     return new Dictionary&lt;string, object?&gt;
         ///     {
-        ///         ["vpcId"] = .Where(vpc =&gt; vpc.Name == myVpcName).Select(vpc =&gt; 
-        ///         {
+        ///         ["vpcId"] = .Where(vpc =&gt; {
+        ///             return vpc["name"] == myVpcName;
+        ///         }).Select(vpc =&gt; {
         ///             return vpc;
         ///         }).ToList()[0].Id,
         ///     };
