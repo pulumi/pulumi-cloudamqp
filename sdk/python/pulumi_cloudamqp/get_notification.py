@@ -179,9 +179,9 @@ def get_notification(instance_id: Optional[_builtins.int] = None,
         type=pulumi.get(__ret__, 'type'),
         value=pulumi.get(__ret__, 'value'))
 def get_notification_output(instance_id: pulumi.Input[Optional[_builtins.int]] = None,
-                            name: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
-                            recipient_id: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                            responders: pulumi.Input[Optional[Optional[Sequence[Union['GetNotificationResponderArgs', 'GetNotificationResponderArgsDict', 'outputs.GetNotificationResponderResult']]]]] = None,
+                            name: pulumi.Input[Optional[_builtins.str]] = None,
+                            recipient_id: pulumi.Input[Optional[_builtins.int]] = None,
+                            responders: pulumi.Input[Optional[Sequence[pulumi.Input[Union['GetNotificationResponderArgs', 'GetNotificationResponderArgsDict', 'outputs.GetNotificationResponderResult']]]]] = None,
                             opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetNotificationResult]:
     """
     Use this data source to retrieve information about default or created recipients. The recipient will

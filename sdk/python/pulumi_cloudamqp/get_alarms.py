@@ -126,7 +126,7 @@ def get_alarms(instance_id: Optional[_builtins.int] = None,
         instance_id=pulumi.get(__ret__, 'instance_id'),
         type=pulumi.get(__ret__, 'type'))
 def get_alarms_output(instance_id: pulumi.Input[Optional[_builtins.int]] = None,
-                      type: pulumi.Input[Optional[Optional[_builtins.str]]] = None,
+                      type: pulumi.Input[Optional[_builtins.str]] = None,
                       opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetAlarmsResult]:
     """
     <!-- markdownlint-disable MD033 -->

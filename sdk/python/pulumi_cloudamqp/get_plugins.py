@@ -180,12 +180,12 @@ def get_plugins(enabled: Optional[_builtins.bool] = None,
         required=pulumi.get(__ret__, 'required'),
         sleep=pulumi.get(__ret__, 'sleep'),
         timeout=pulumi.get(__ret__, 'timeout'))
-def get_plugins_output(enabled: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
+def get_plugins_output(enabled: pulumi.Input[Optional[_builtins.bool]] = None,
                        instance_id: pulumi.Input[Optional[_builtins.int]] = None,
-                       recommended: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                       required: pulumi.Input[Optional[Optional[_builtins.bool]]] = None,
-                       sleep: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
-                       timeout: pulumi.Input[Optional[Optional[_builtins.int]]] = None,
+                       recommended: pulumi.Input[Optional[_builtins.bool]] = None,
+                       required: pulumi.Input[Optional[_builtins.bool]] = None,
+                       sleep: pulumi.Input[Optional[_builtins.int]] = None,
+                       timeout: pulumi.Input[Optional[_builtins.int]] = None,
                        opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[GetPluginsResult]:
     """
     Use this data source to retrieve information about installed and available plugins for the CloudAMQP

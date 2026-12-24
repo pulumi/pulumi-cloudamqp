@@ -2515,19 +2515,19 @@ class TrustStoreHttpArgs:
 
 
 class GetNotificationResponderArgsDict(TypedDict):
-    id: _builtins.str
+    id: pulumi.Input[_builtins.str]
     """
     (Optional) Identifier in UUID format
     """
-    name: _builtins.str
+    name: pulumi.Input[_builtins.str]
     """
     The name set for the recipient.
     """
-    type: _builtins.str
+    type: pulumi.Input[_builtins.str]
     """
     (Required) Type of responder. [`team`, `user`, `escalation`, `schedule`]
     """
-    username: _builtins.str
+    username: pulumi.Input[_builtins.str]
     """
     (Optional) Username of the responder
     """
@@ -2535,15 +2535,15 @@ class GetNotificationResponderArgsDict(TypedDict):
 @pulumi.input_type
 class GetNotificationResponderArgs:
     def __init__(__self__, *,
-                 id: _builtins.str,
-                 name: _builtins.str,
-                 type: _builtins.str,
-                 username: _builtins.str):
+                 id: pulumi.Input[_builtins.str],
+                 name: pulumi.Input[_builtins.str],
+                 type: pulumi.Input[_builtins.str],
+                 username: pulumi.Input[_builtins.str]):
         """
-        :param _builtins.str id: (Optional) Identifier in UUID format
-        :param _builtins.str name: The name set for the recipient.
-        :param _builtins.str type: (Required) Type of responder. [`team`, `user`, `escalation`, `schedule`]
-        :param _builtins.str username: (Optional) Username of the responder
+        :param pulumi.Input[_builtins.str] id: (Optional) Identifier in UUID format
+        :param pulumi.Input[_builtins.str] name: The name set for the recipient.
+        :param pulumi.Input[_builtins.str] type: (Required) Type of responder. [`team`, `user`, `escalation`, `schedule`]
+        :param pulumi.Input[_builtins.str] username: (Optional) Username of the responder
         """
         pulumi.set(__self__, "id", id)
         pulumi.set(__self__, "name", name)
@@ -2552,50 +2552,50 @@ class GetNotificationResponderArgs:
 
     @_builtins.property
     @pulumi.getter
-    def id(self) -> _builtins.str:
+    def id(self) -> pulumi.Input[_builtins.str]:
         """
         (Optional) Identifier in UUID format
         """
         return pulumi.get(self, "id")
 
     @id.setter
-    def id(self, value: _builtins.str):
+    def id(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "id", value)
 
     @_builtins.property
     @pulumi.getter
-    def name(self) -> _builtins.str:
+    def name(self) -> pulumi.Input[_builtins.str]:
         """
         The name set for the recipient.
         """
         return pulumi.get(self, "name")
 
     @name.setter
-    def name(self, value: _builtins.str):
+    def name(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "name", value)
 
     @_builtins.property
     @pulumi.getter
-    def type(self) -> _builtins.str:
+    def type(self) -> pulumi.Input[_builtins.str]:
         """
         (Required) Type of responder. [`team`, `user`, `escalation`, `schedule`]
         """
         return pulumi.get(self, "type")
 
     @type.setter
-    def type(self, value: _builtins.str):
+    def type(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "type", value)
 
     @_builtins.property
     @pulumi.getter
-    def username(self) -> _builtins.str:
+    def username(self) -> pulumi.Input[_builtins.str]:
         """
         (Optional) Username of the responder
         """
         return pulumi.get(self, "username")
 
     @username.setter
-    def username(self, value: _builtins.str):
+    def username(self, value: pulumi.Input[_builtins.str]):
         pulumi.set(self, "username", value)
 
 
